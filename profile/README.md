@@ -1,30 +1,52 @@
-# Only-SIM
+# One eSIM — eSIM as a Service
 
-**Global eSIM management platform for B2B resellers and telecom operators.**
+**Proprietary AI-enabled platform that lets companies offer global eSIM connectivity under their own brand.**
 
-We build the infrastructure that enables companies to sell, manage, and support eSIM connectivity worldwide — under their own brand.
+Coverage: 200+ countries · 24/7 AI-powered support · Cloud-native infrastructure
 
 ---
 
-## What We Build
+## Partner Models
 
-### Admin Portal
-Back-office platform for operators and resellers to manage the full eSIM lifecycle:
-- **Product Constructor** — configure eSIM packages by region, bundle, and tariff
-- **Order & Inventory Management** — track purchases and activated eSIMs (ICCIDs)
-- **Customer & Company Management** — onboard B2B resellers and their end users
-- **Support Tickets** — handle customer requests with AI-assisted chat
-- **Analytics Dashboard** — revenue, traffic, and usage metrics
-- **White-label Configuration** — branding, colors, and domain settings per reseller
+### 1-eSIM Grow — White-Label Operator
+Full capacity of an eSIM Telco Provider. You control the brand, pricing, margin, and payment flow. Integration via API directly into your existing product, booking, or checkout flow.
 
-### Retailer Site
-Customer-facing storefront automatically branded per reseller. Products configured in the admin portal become available for purchase here.
+- White-label retail store with your branding
+- You set bundle prices and manage the margin
+- Revenue from bundle sales, top-ups, and unused traffic share
+- Customer payment gateway is yours
 
-### Backend API
-Shared REST API powering both the admin portal and retailer site. Handles authentication, eSIM provisioning, billing, and integrations with connectivity providers.
+### 1-eSIM Boost — Affiliate & Reseller
+Monetize your existing audience by offering premium global eSIM solutions via trackable links and a branded landing + checkout page.
 
-### AI Support Bot
-Automated assistant for end customers — handles product purchases, balance inquiries, and support queries directly through chat.
+- White-labeled landing page provided by 1-eSIM
+- Earn commissions on each eSIM sold and top-ups
+- Real-time analytics on conversions and revenue
+- Minimal technical integration required
+
+---
+
+## Products
+
+| Product | For | Description |
+|---------|-----|-------------|
+| **eSIM as a Service** | Resellers & operators | Integrate eSIM into your product portfolio via API |
+| **eSIM for Enterprises** | Corporate teams | Secure mobile internet for employees in 200+ countries with cost control |
+| **Partner Solutions** | Travel, fintech, telecom | Embed global connectivity into your value proposition |
+
+---
+
+## Platform
+
+Proprietary, in-house developed eSIM management platform:
+
+- **B2B Customer Portal** — product catalog, eSIM warehouse, customer management
+- **White-label Retail Store** — branded storefront per partner
+- **Management Dashboard** — real-time KPIs: revenue, margin, usage, subscribers
+- **REST API & Webhooks** — full programmatic access for custom integrations
+- **AI Support Bots** — WhatsApp & Telegram bots for 24/7 customer support
+- **BI & Reporting** — data-driven insights via Cloud LLM-powered analytics
+- **Vendor Integration Layer** — connects to MNOs and wholesale eSIM providers
 
 ---
 
@@ -40,9 +62,10 @@ Automated assistant for end customers — handles product purchases, balance inq
 
 ---
 
-## Key Concepts
+## Contact
 
-- **Multi-tenant** — each B2B company gets its own branded environment
-- **White-label** — full UI/domain customization per reseller
-- **Provider-agnostic** — connects to multiple eSIM connectivity providers
-- **Role-based access** — Admin, Support, Customer roles with granular permissions
+- **Website:** [1-esim.com](https://www.1-esim.com)
+- **Partnerships:** Sales@1-esim.com
+- **Support:** info@1-esim.com
+
+© 2025 OnlySIM Ltd.
